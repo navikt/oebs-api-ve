@@ -10,19 +10,16 @@ spec:
   port: 8080
   envFrom:
     - secret: oebs-api-ve
-  env:
-    - name: SPRING_PROFILES_ACTIVE
-      value: prod
   replicas:
     min: 2
     max: 3
     cpuThresholdPercentage: 50
   liveness:
-    path: /internal/isalive
+    path: /actuator/health/liveness
     initialDelay: 60
     timeout: 10
   readiness:
-    path: /internal/isready
+    path: /actuator/health/readiness
     initialDelay: 60
     timeout: 20
   resources:
