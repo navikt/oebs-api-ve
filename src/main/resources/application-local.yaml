@@ -18,8 +18,3 @@ vieri:
     loaddimensions: https://mock-vieri.net/LoadSuppliers
   ocp:
     management: 123456
-
-oebs:
-  environment: OEBSP
-  version: 0.7.1
-  date: 05.05.2026
